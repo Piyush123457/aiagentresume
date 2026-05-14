@@ -1,0 +1,127 @@
+[
+    {
+        "profile": {
+            "name": "Piyush Jaiswal",
+            "email": "pj32167@gmail.com",
+            "phone": "+91-7878127576",
+            "education": [
+                "Bachelor of Technology in Computer Engineering, National Institute of Technology, Kurukshetra, 2023-2027, CGPA: 8.61 / 10",
+                "Class XII, Royal International School, Jaipur, 2020-2021, Score: 94.4%"
+            ],
+            "skills": [
+                "C++",
+                "C",
+                "Java",
+                "Python",
+                "HTML",
+                "CSS",
+                "Bootstrap",
+                "JavaScript",
+                "React.js",
+                "Node.js",
+                "Express.js",
+                "Next.js",
+                "MySQL",
+                "PostgreSQL",
+                "Generative AI",
+                "LLM Integration (Gemini)",
+                "Prompt Engineering",
+                "RAG Basics",
+                "Git",
+                "GitHub",
+                "Postman",
+                "Docker (basic)",
+                "Vercel",
+                "REST APIs",
+                "Object-Oriented Programming (OOP)",
+                "Data Structures and Algorithms (DSA)"
+            ],
+            "experience": [
+                "Software Developer"
+            ],
+            "certifications": [],
+            "projects": [
+                "ExceptionAI \u2014 AI Career Platform | Next.js, React.js, PostgreSQL, Gemini API | GitHub",
+                "Tchatbot \u2014 Intelligent Chatbot System | MERN, Stripe API, JWT | GitHub",
+                "MovieMax \u2014 Data-Driven UI Application | React.js, Material UI, Axios, TMDB API | GitHub"
+            ],
+            "github": "linkedin.com/in/piyush-jaiswal",
+            "linkedin": "linkedin.com/in/piyush-jaiswal",
+            "portfolio": null,
+            "total_years_experience": "Not specified",
+            "grammar_and_structure_quality": "9/10, The resume is well-structured and easy to read, with a clear format and proper use of grammar.",
+            "filename": "myresumetailormicro.pdf"
+        },
+        "score": {
+            "skills_score": 9.5,
+            "experience_score": 8.1,
+            "education_score": 7.3,
+            "projects_score": 6.3,
+            "communication_score": 9.0,
+            "weighted_total": 8.1,
+            "justifications": "- Skills: The candidate scored 9.5 in skills as their profile showcases a strong foundation in programming languages such as C++, Java, Python, and JavaScript, along with expertise in frameworks like React.js, Node.js, and Next.js, which are all required skills for the Software Developer role.\n- Experience: The candidate scored 8.1 in experience, likely due to their listed experience as a Software Developer, although the total years of experience are not specified, which might have prevented a perfect score, considering the job description requires 0-1 year of experience.\n- Education: The candidate scored 7.3 in education, as they have a Bachelor of Technology in Computer Engineering, which matches the education requirement in the job description, but the score might be lower due to the lack of certifications or higher education degrees.\n- Projects: The candidate scored 6.3 in projects, despite having a portfolio that includes projects like ExceptionAI, Tchatbot, and MovieMax, which demonstrate their skills in software development, AI, and web development, suggesting that the projects might not be directly aligned with the job requirements or lack detail in the provided information.\n- Communication: The candidate scored 9.0 in communication, indicating that their resume is well-structured, easy to read, and free of grammatical errors, with a clear format and proper use of grammar, making it easy for the recruiter to assess their qualifications."
+        },
+        "rank": 1,
+        "recommendation": "Hire"
+    },
+    {
+        "profile": {
+            "name": "Piyush Jaiswal",
+            "email": "123102166@nitkkr.ac.in",
+            "phone": "91 7878127576",
+            "education": [
+                "Bachelor of Technology in Computer Engineering, CGPA: 8.617, National Institute of Technology, Kurukshetra, 2023-2027",
+                "Class XII (RBSE) \u2013 94.4%, Royal International School, Jaipur, Rajasthan, 2020-2021"
+            ],
+            "skills": [
+                "C++",
+                "C",
+                "Java",
+                "Python",
+                "HTML",
+                "CSS",
+                "Bootstrap",
+                "JavaScript",
+                "React.js",
+                "Node.js",
+                "Express.js",
+                "Next.js",
+                "MySQL",
+                "PostgreSQL",
+                "Git",
+                "GitHub",
+                "Postman",
+                "Vercel",
+                "Object-Oriented Programming (OOP)",
+                "Data Structures and Algorithms (DSA)",
+                "Time Management",
+                "Public Speaking",
+                "Team Collaboration"
+            ],
+            "experience": [],
+            "certifications": [],
+            "projects": [
+                "Tchatbot",
+                "MoviesApp",
+                "ExceptionAI"
+            ],
+            "github": "https://github.com/Piyush",
+            "linkedin": null,
+            "portfolio": null,
+            "total_years_experience": "0",
+            "grammar_and_structure_quality": "9/10, The resume is well-structured and easy to read, with proper use of grammar and punctuation.",
+            "filename": "piyushoffcampusresume.pdf"
+        },
+        "score": {
+            "skills_score": 9.6,
+            "experience_score": 0.0,
+            "education_score": 7.6,
+            "projects_score": 5.0,
+            "communication_score": 9.0,
+            "weighted_total": 5.9,
+            "justifications": "- Skills: The candidate scored 9.6 in skills, which is justified as their profile lists a wide range of relevant programming languages and technologies, including C++, Java, Python, HTML, CSS, JavaScript, React.js, Node.js, and MySQL, that match the skills required for the Software Developer role.\n- Experience: The candidate scored 0.0 in experience, which is justified as their profile does not list any prior work experience, aligning with the 0-1 year experience requirement in the job description, but lacking any actual experience.\n- Education: The candidate scored 7.6 in education, which is justified as their profile shows a strong educational background in Computer Engineering with a CGPA of 8.617, matching the required education in the job description, but the score is not perfect possibly due to the education being ongoing (2023-2027).\n- Projects: The candidate scored 5.0 in projects, which is justified as their profile lists a few projects such as Tchatbot, MoviesApp, and ExceptionAI, but the details of these projects are limited, and it's unclear how they demonstrate the candidate's capabilities in software development.\n- Communication: The candidate scored 9.0 in communication, which is justified as their resume is well-structured, easy to read, and has proper use of grammar and punctuation, indicating strong communication skills, which is essential for collaborating effectively within a team as required by the job description."
+        },
+        "rank": 2,
+        "recommendation": "Maybe"
+    }
+]
