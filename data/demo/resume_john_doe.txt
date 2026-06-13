@@ -1,0 +1,28 @@
+John Doe
+Email: john.doe@email.com
+Phone: +1-555-0199
+GitHub: github.com/johndoe
+LinkedIn: linkedin.com/in/johndoe
+
+Summary:
+Experienced Backend Engineer with 6 years of expertise in Python, FastAPI, and building LLM-based applications. Passionate about LangGraph and modern AI agents.
+
+Education:
+- Bachelor of Science in Computer Science, University of Technology (2016 - 2020)
+
+Skills:
+- Languages: Python, JavaScript, SQL
+- Frameworks: FastAPI, LangChain, LangGraph, Django, Streamlit
+- Tools: Docker, Git, SQLite, PostgreSQL, Pytest
+
+Experience:
+- Senior Software Engineer at AI Solutions Corp (2022 - Present)
+  * Led the development of FastAPI backends for multiple LLM agent applications.
+  * Designed and built LangGraph agent workflows, cutting processing time by 30%.
+- Python Developer at WebTech Inc (2020 - 2022)
+  * Built REST APIs using FastAPI and Django.
+  * Integrated third-party APIs and managed SQLite databases.
+
+Projects:
+- HR Shortlisting Agent: An AI agent built using LangGraph and Streamlit to parse resumes and score candidates.
+- ChatPDF: A LangChain tool to chat with PDF documents using OpenAI embeddings.

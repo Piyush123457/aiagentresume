@@ -1,0 +1,16 @@
+Job Title: Senior Python Developer
+Location: Remote
+Type: Full-time
+
+Responsibilities:
+- Build and maintain scalable backend services using Python, FastAPI, and LangChain.
+- Design and optimize SQL databases using SQLAlchemy and SQLite/PostgreSQL.
+- Implement LLM agentic workflows using LangGraph.
+- Collaborate with frontend engineers to integrate user-facing features.
+
+Requirements:
+- 5+ years of experience in Python development.
+- Strong knowledge of FastAPI, Uvicorn, and pydantic.
+- Familiarity with AI frameworks like LangChain or LangGraph.
+- Educational background in Computer Science or a related field (Bachelor's or Master's).
+- Excellent communication and collaboration skills.

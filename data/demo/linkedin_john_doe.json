@@ -1,0 +1,28 @@
+{
+  "name": "John Doe",
+  "headline": "Senior Software Engineer | Python, FastAPI, LangGraph & AI Agents Expert",
+  "experience": [
+    "Senior Software Engineer at AI Solutions Corp (2022 - Present) - Lead LLM agent architect, FastAPI design.",
+    "Python Developer at WebTech Inc (2020 - 2022) - REST API development, backend database optimizations."
+  ],
+  "skills": [
+    "Python",
+    "FastAPI",
+    "LangGraph",
+    "LangChain",
+    "Artificial Intelligence",
+    "SQLAlchemy",
+    "Streamlit"
+  ],
+  "education": [
+    "BS in Computer Science, University of Technology"
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect",
+    "DeepLearning.AI Generative AI Developer"
+  ],
+  "projects": [
+    "HR Shortlisting Agent using LangGraph",
+    "ChatPDF with LangChain"
+  ]
+}
